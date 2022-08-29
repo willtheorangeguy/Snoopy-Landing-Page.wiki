@@ -1,4 +1,4 @@
-**Want a basic overview?** Read the [`README.md`](https://github.com/willtheorangeguy/Snoopy-Landing-Page#readme). 
+**Want a basic overview?** Read the [`README`](https://github.com/willtheorangeguy/Snoopy-Landing-Page#readme). 
 
 **Want to download the project?** Head to the [Releases](https://github.com/willtheorangeguy/Snoopy-Landing-Page/releases/latest) page. 
 
